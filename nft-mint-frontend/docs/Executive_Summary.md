@@ -1,3 +1,5 @@
+> **Historical proposal.** It does not describe the current plans, prices or minting limits: see the [live plans](https://www.oasisweb4.com/pricing).
+
 # OASIS NFT Minting: Executive Summary
 
 **One-Page Overview for Investors, Partners, and Decision-Makers**
