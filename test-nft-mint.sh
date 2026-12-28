@@ -3,7 +3,7 @@
 echo "🔐 Step 1: Authenticating..."
 AUTH_RESPONSE=$(curl -k -s -X POST https://localhost:5004/api/avatar/authenticate \
   -H "Content-Type: application/json" \
-  -d '{"username":"metabricks_admin","password":"Uppermall1!"}')
+  -d '{"username":"metabricks_admin","password":"'"${SITE_AVATAR_PASSWORD:?Set SITE_AVATAR_PASSWORD}"'"}')
 
 echo "$AUTH_RESPONSE" | grep -q "Avatar Successfully Authenticated"
 if [ $? -eq 0 ]; then

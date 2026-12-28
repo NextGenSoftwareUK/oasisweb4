@@ -55,7 +55,7 @@ cat > ~/.zcash/zcash.conf << EOF
 testnet=1
 server=1
 rpcuser=oasis
-rpcpassword=Uppermall1!
+rpcpassword=<SITE_AVATAR_PASSWORD>
 rpcallowip=127.0.0.1
 rpcport=18232
 addnode=testnet.z.cash
@@ -71,7 +71,7 @@ EOF
 "ZcashBridge": {
   "RpcUrl": "http://localhost:18232",
   "RpcUser": "oasis",
-  "RpcPassword": "Uppermall1!",
+  "RpcPassword": "<SITE_AVATAR_PASSWORD>",
   "Network": "testnet"
 }
 ```
@@ -87,7 +87,7 @@ Once configured, test the connection:
 ```bash
 # Using curl
 curl -X POST http://localhost:18232 \
-  -u oasis:Uppermall1! \
+  -u oasis:<SITE_AVATAR_PASSWORD> \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","method":"getinfo","params":[],"id":1}'
 

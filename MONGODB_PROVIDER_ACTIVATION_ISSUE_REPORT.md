@@ -82,7 +82,7 @@ ACTIVATING DEFAULT PROVIDER...    ← This message NEVER appears
       "OASISProviderBootType": "Warm",
       "MongoDBOASIS": {
         "DBName": "OASISAPI_DEV",
-        "ConnectionString": "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
+        "ConnectionString": "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
       }
     }
   }
@@ -248,7 +248,7 @@ System.Console.WriteLine($"🔧 BootOASIS result: IsError={bootResult.IsError}, 
 {
   "MongoDBOASIS": {
     "DBName": "OASISAPI_DEV",
-    "ConnectionString": "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
+    "ConnectionString": "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
   }
 }
 ```
@@ -303,7 +303,7 @@ System.Console.WriteLine($"🔧 BootOASIS result: IsError={bootResult.IsError}, 
 1. Clone repository and checkout `max-build2` branch
 2. Ensure MongoDB Atlas credentials in `OASIS_DNA.json`:
    ```json
-   "ConnectionString": "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/..."
+   "ConnectionString": "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/..."
    ```
 3. Start API:
    ```bash
@@ -314,7 +314,7 @@ System.Console.WriteLine($"🔧 BootOASIS result: IsError={bootResult.IsError}, 
    ```bash
    curl -k -X POST "https://localhost:5004/api/avatar/authenticate" \
      -H "Content-Type: application/json" \
-     -d '{"username":"metabricks_admin","password":"Uppermall1!"}'
+     -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}'
    ```
 5. **Observe:** Response shows `"currentOASISProvider": "Default"` and authentication fails
 
@@ -421,7 +421,7 @@ System.Console.WriteLine($"🔧 BootOASIS result: IsError={bootResult.IsError}, 
 {
   "MongoDBOASIS": {
     "DBName": "OASISAPI_DEV", 
-    "ConnectionString": "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
+    "ConnectionString": "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
   }
 }
 ```
@@ -525,7 +525,7 @@ curl -k -X POST "https://localhost:5004/api/avatar/authenticate" \
 ### Authentication Test (Existing MongoDB Avatar)
 ```bash
 curl -k -X POST "https://localhost:5004/api/avatar/authenticate" \
-  -d '{"username":"metabricks_admin","password":"Uppermall1!"}'
+  -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}'
 ```
 
 **Result:** ❌ Failed (HTTP 401)

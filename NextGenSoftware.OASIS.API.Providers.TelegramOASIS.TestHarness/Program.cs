@@ -19,7 +19,7 @@ namespace NextGenSoftware.OASIS.API.Providers.TelegramOASIS.TestHarness
                 // Configuration for Telegram Provider
                 string botToken = "7927576561:AAEFHa3k1t6kj0t6wOu6QtU61KRsNxOoeMo";
                 string webhookUrl = "https://oasisweb4.one/api/telegram/webhook";
-                string mongoConnectionString = "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4";
+                string mongoConnectionString = "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4";
 
                 // Initialize provider
                 Console.WriteLine("Initializing TelegramOASIS provider...");

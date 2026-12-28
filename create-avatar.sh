@@ -11,7 +11,7 @@ curl -k -X POST "$API_BASE/avatar/register" \
   -d '{
     "username": "metabricks_admin",
     "email": "max.gershfield1@gmail.com",
-    "password": "Uppermall1!",
+    "password": "'"${SITE_AVATAR_PASSWORD:?Set SITE_AVATAR_PASSWORD}"'",
     "firstName": "MetaBricks",
     "lastName": "Admin",
     "avatarType": "User",

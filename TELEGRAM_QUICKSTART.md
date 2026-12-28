@@ -28,7 +28,7 @@ Edit `/NextGenSoftware.OASIS.API.ONODE.WebAPI/OASIS_DNA.json`:
   "TelegramOASIS": {
     "BotToken": "PASTE_YOUR_BOT_TOKEN_HERE",
     "WebhookUrl": "https://oasisweb4.one/api/telegram/webhook",
-    "MongoConnectionString": "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4",
+    "MongoConnectionString": "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4",
     "TreasuryWalletAddress": "Be51B1n3m1MCtZYvH8JEX3LnZZwoREyH4rYoyhMrkxJs",
     "RewardTokenMintAddress": "YOUR_SPL_TOKEN_MINT_ADDRESS",
     "RewardTokenSymbol": "EXP",

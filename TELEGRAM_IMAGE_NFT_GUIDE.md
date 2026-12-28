@@ -78,7 +78,7 @@ Caption: 7vXZK6SQYZu5... | 30-Day Champion | Completed 30-day challenge!
 Update line 243 in `/ONODE/NextGenSoftware.OASIS.API.ONODE.WebAPI/Startup.cs`:
 
 ```csharp
-var pinataJwt = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."; // Your actual JWT
+var pinataJwt = "<PINATA_API_KEY>"; // Your actual JWT
 ```
 
 ### Step 3: Rebuild & Run

@@ -296,7 +296,7 @@ cd nft-mint-studio-white-label
    SOLANA_RPC_URL="https://your-alchemy-url.com"
    
    # IPFS/Pinata
-   PINATA_JWT="your-pinata-jwt-token"
+   PINATA_JWT="<PINATA_API_KEY>"
    PINATA_GATEWAY="https://gateway.pinata.cloud"
    
    # Authentication (if using OASIS auth)

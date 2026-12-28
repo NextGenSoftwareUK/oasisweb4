@@ -15,7 +15,7 @@ export type CredentialsPanelProps = {
 
 export function CredentialsPanel({
   defaultUsername = "metabricks_admin",
-  defaultPassword = "Uppermall1!",
+  defaultPassword = '',
   baseUrl,
   onAuthenticate,
   onAcquireAvatar,
@@ -90,7 +90,7 @@ export function CredentialsPanel({
             value={password}
             onChange={(event) => setPassword(event.target.value)}
             className="mt-2 w-full rounded-lg border border-[var(--color-card-border)]/60 bg-[rgba(9,14,32,0.85)] px-3 py-2 text-sm text-[var(--color-foreground)] focus:border-[var(--accent)] focus:outline-none"
-            placeholder="Uppermall1!"
+            placeholder=""
           />
         </div>
         <div className="flex flex-col gap-3">

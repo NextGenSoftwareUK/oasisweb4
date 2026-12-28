@@ -84,7 +84,7 @@ export OASIS_API_URL=http://oasisweb4.one
 # Test devnet endpoint
 curl -X POST "https://devnet.oasisweb4.one/api/avatar/authenticate" \
   -H "Content-Type: application/json" \
-  -d '{"email": "anorak@oasisweb4.com", "password": "Uppermall1!"}'
+  -d '{"email": "anorak@oasisweb4.com", "password": "<SITE_AVATAR_PASSWORD>"}'
 ```
 
 ### Mainnet Production
@@ -92,7 +92,7 @@ curl -X POST "https://devnet.oasisweb4.one/api/avatar/authenticate" \
 # Test mainnet endpoint
 curl -X POST "https://oasisweb4.one/api/avatar/authenticate" \
   -H "Content-Type: application/json" \
-  -d '{"email": "anorak@oasisweb4.com", "password": "Uppermall1!"}'
+  -d '{"email": "anorak@oasisweb4.com", "password": "<SITE_AVATAR_PASSWORD>"}'
 ```
 
 ## Environment Variables

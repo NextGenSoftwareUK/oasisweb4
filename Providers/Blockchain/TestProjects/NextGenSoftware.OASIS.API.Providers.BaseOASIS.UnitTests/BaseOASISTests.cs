@@ -12,7 +12,7 @@ namespace NextGenSoftware.OASIS.API.Providers.BaseOASIS.UnitTests;
 public class BaseOASISTests
 {
     private const string TestHostUri = "https://sepolia.base.org";
-    private const string TestPrivateKey = "0000000000000000000000000000000000000000000000000000000000000001";
+    private static readonly string TestPrivateKey = (Environment.GetEnvironmentVariable("CHAIN_PRIVATE_KEY") ?? throw new InvalidOperationException("Set CHAIN_PRIVATE_KEY"));
     private const BigInteger TestChainId = 84532; // Base Sepolia Testnet
     private const string TestContractAddress = "0x0000000000000000000000000000000000000000";
 

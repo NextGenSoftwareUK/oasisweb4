@@ -144,7 +144,7 @@ cat > ~/.zcash/zcash.conf << EOF
 testnet=1
 server=1
 rpcuser=oasis
-rpcpassword=Uppermall1!
+rpcpassword=<SITE_AVATAR_PASSWORD>
 rpcallowip=127.0.0.1
 rpcport=18232
 EOF
@@ -201,7 +201,7 @@ export ZCASH_BRIDGE_POOL_ADDRESS="zt1bridgepool"
 # Or if using local node
 # export ZCASH_RPC_URL="http://localhost:18232"
 # export ZCASH_RPC_USER="oasis"
-# export ZCASH_RPC_PASSWORD="Uppermall1!"
+# export ZCASH_RPC_PASSWORD="<SITE_AVATAR_PASSWORD>"
 ```
 
 ### Load Environment

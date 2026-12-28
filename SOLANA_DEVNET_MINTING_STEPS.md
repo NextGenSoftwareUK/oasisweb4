@@ -91,7 +91,7 @@ Once the console shows `Now listening on http://localhost:5003` you’re good.
 ```bash
 TOKEN=$(curl -sk -X POST https://localhost:5004/api/avatar/authenticate \
   -H 'Content-Type: application/json' \
-  -d '{"username":"metabricks_admin","password":"Uppermall1!"}' | jq -r '.result.result.jwtToken')
+  -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}' | jq -r '.result.result.jwtToken')
 
 curl -sk -X POST https://localhost:5004/api/provider/register-provider-type/SolanaOASIS \
   -H "Authorization: Bearer $TOKEN"

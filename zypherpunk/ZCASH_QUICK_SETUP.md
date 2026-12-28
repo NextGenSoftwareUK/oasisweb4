@@ -47,7 +47,7 @@ If public endpoints don't work, set up a minimal local testnet node:
 
 ```bash
 # Quick testnet setup (if Zcash is installed)
-zcashd -testnet -server -rpcuser=oasis -rpcpassword=Uppermall1! -rpcallowip=127.0.0.1
+zcashd -testnet -server -rpcuser=oasis -rpcpassword=<SITE_AVATAR_PASSWORD> -rpcallowip=127.0.0.1
 ```
 
 ## For Demo Purposes

@@ -217,7 +217,7 @@ var depositResult = await aztecBridge.DepositAsync(
 var withdrawResult = await aztecBridge.WithdrawAsync(
     amount: 0.5m,
     senderAccountAddress: "0x09d16dbfac70e06fc61cbd984190ac9d385131f1011faeb436da4e17eaa2a686",
-    senderPrivateKey: "0x13b1096a8b708a4788ce8ff9189b85e17b0846dc9df676361a24eb618b1c50de"
+    senderPrivateKey: "<CHAIN_PRIVATE_KEY>"
 );
 ```
 

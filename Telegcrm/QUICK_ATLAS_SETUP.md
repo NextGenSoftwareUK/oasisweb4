@@ -35,13 +35,13 @@ Go to: https://www.mongodb.com/cloud/atlas/register
 Replace `<username>` and `<password>`:
 
 ```
-mongodb+srv://telegcrm:YOUR_PASSWORD@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
+mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
 ```
 
 ### 7. Set Environment Variable
 
 ```bash
-export MONGODB_CONNECTION_STRING="mongodb+srv://telegcrm:YOUR_PASSWORD@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
+export MONGODB_CONNECTION_STRING="mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
 ```
 
 ### 8. Run Server

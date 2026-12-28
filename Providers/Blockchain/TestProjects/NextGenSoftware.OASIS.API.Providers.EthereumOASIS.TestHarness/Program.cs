@@ -18,7 +18,7 @@ namespace NextGenSoftware.OASIS.API.Providers.EthereumOASIS.TestHarness
     internal static class Program
     {
         private static readonly string _chainUrl = "http://testchain.nethereum.com:8545";
-        private static readonly string _chainPrivateKey = "0x7580e7fb49df1c861f0050fae31c2224c6aba908e116b8da44ee8cd927b990b0";
+        private static readonly string _chainPrivateKey = (Environment.GetEnvironmentVariable("CHAIN_PRIVATE_KEY") ?? throw new InvalidOperationException("Set CHAIN_PRIVATE_KEY"));
         private static readonly BigInteger _chainId = 444444444500;
         private static string _contractAddress = "0x06a2dabf7fec27d27f9283cb2de1cd328685510c";
 

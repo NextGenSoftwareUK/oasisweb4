@@ -115,7 +115,7 @@ Verify data is being stored:
 
 ```javascript
 // Connect to MongoDB
-mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/
+mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/
 
 // Check collections
 db.telegram_avatars.find()

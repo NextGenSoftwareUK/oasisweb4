@@ -12,7 +12,7 @@ namespace NextGenSoftware.OASIS.API.Providers.AvalancheOASIS.UnitTests;
 public class AvalancheOASISTests
 {
     private const string TestHostUri = "https://api.avax-test.network/ext/bc/C/rpc";
-    private const string TestPrivateKey = "0000000000000000000000000000000000000000000000000000000000000001";
+    private static readonly string TestPrivateKey = (Environment.GetEnvironmentVariable("CHAIN_PRIVATE_KEY") ?? throw new InvalidOperationException("Set CHAIN_PRIVATE_KEY"));
     private const BigInteger TestChainId = 43113; // Avalanche Fuji Testnet
     private const string TestContractAddress = "0x0000000000000000000000000000000000000000";
 

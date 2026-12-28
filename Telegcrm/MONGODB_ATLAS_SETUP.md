@@ -82,7 +82,7 @@ mongodb+srv://<username>:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true
 
 **After:**
 ```
-mongodb+srv://telegcrm:YourPassword123@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
+mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
 ```
 
 ---
@@ -92,7 +92,7 @@ mongodb+srv://telegcrm:YourPassword123@cluster0.xxxxx.mongodb.net/?retryWrites=t
 ### Option A: Environment Variable (Recommended)
 
 ```bash
-export MONGODB_CONNECTION_STRING="mongodb+srv://telegcrm:YourPassword@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
+export MONGODB_CONNECTION_STRING="mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
 ```
 
 Then run:
@@ -108,7 +108,7 @@ Create `appsettings.json` in TestServer folder:
 ```json
 {
   "MongoDB": {
-    "ConnectionString": "mongodb+srv://telegcrm:YourPassword@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
+    "ConnectionString": "mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority"
   }
 }
 ```

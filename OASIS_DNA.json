@@ -90,7 +90,7 @@
       },
       "MongoDBOASIS": {
         "DBName": "OASISAPI_DEV",
-        "ConnectionString": "mongodb+srv://OASISWEB4:Uppermall1%21@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
+        "ConnectionString": "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
       },
       "EOSIOOASIS": {
         "AccountName": "oasis",
@@ -108,25 +108,25 @@
         "ConnectionString": ""
       },
       "EthereumOASIS": {
-        "ChainPrivateKey": "0x88b002883021f592f2225fc91615c32c284c099192dced42c5ff325067c1d42f",
+        "ChainPrivateKey": "<CHAIN_PRIVATE_KEY>",
         "ChainId": 11155111,
         "ContractAddress": "0x0000000000000000000000000000000000000000",
         "ConnectionString": "https://sepolia.infura.io/v3/9aa3d95b3bc440fa88ea12eaa4456161"
       },
       "ArbitrumOASIS": {
-        "ChainPrivateKey": "0xf86aeb1485e328b3fef9d8f3dabc868e00ecccfcd1097c3e07d3bd7479129662",
+        "ChainPrivateKey": "<CHAIN_PRIVATE_KEY>",
         "ChainId": 421614,
         "ContractAddress": "0xbC9f66E4A8076D1ce3Cb8db0A1d95d47061c34A9",
         "ConnectionString": "https://sepolia-rollup.arbitrum.io/rpc"
       },
       "RootstockOASIS": {
-        "ChainPrivateKey": "0x88b002883021f592f2225fc91615c32c284c099192dced42c5ff325067c1d42f",
+        "ChainPrivateKey": "<CHAIN_PRIVATE_KEY>",
         "ContractAddress": "0x0000000000000000000000000000000000000000",
         "Abi": null,
         "ConnectionString": "https://public-node.testnet.rsk.co"
       },
       "PolygonOASIS": {
-        "ChainPrivateKey": "0x88b002883021f592f2225fc91615c32c284c099192dced42c5ff325067c1d42f",
+        "ChainPrivateKey": "<CHAIN_PRIVATE_KEY>",
         "ContractAddress": "0x0000000000000000000000000000000000000000",
         "Abi": null,
         "ConnectionString": "https://rpc-amoy.polygon.technology/"
@@ -142,13 +142,13 @@
       },
       "SolanaOASIS": {
         "WalletMnemonicWords": "drift blue option right reduce eager extra federal become badge reason call",
-        "PrivateKey": "45BiYK1XjngQTu6asQorrpXsk5EUyhkrKWzdc66pMShnRFeTUqLEbUUirfC2ixfrjBtnufJrZ8qX7KtyaMhiEmDa",
+        "PrivateKey": "<CHAIN_PRIVATE_KEY>",
         "PublicKey": "6rF4zzvuBgM5RgftahPQHuPfp9WmVLYkGn44CkbRijfv",
         "ConnectionString": "https://api.devnet.solana.com"
       },
       "CargoOASIS": {
         "SingingMessage": "",
-        "PrivateKey": "3p4mTDUt2zwsg8p828LbFL9SmmTKMhHjqRJt9o6daYw14gwEPap6WPF3KXezyQJRPF1TcRaaSZ8XEctUQWX4QmaT",
+        "PrivateKey": "<CHAIN_PRIVATE_KEY>",
         "HostUrl": "",
         "ConnectionString": ""
       },

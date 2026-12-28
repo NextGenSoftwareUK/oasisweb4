@@ -10,7 +10,7 @@ curl -k -X POST "$API_BASE/avatar/authenticate" \
   -H "Content-Type: application/json" \
   -d '{
     "username": "metabricks_admin",
-    "password": "Uppermall1!"
+    "password": "'"${SITE_AVATAR_PASSWORD:?Set SITE_AVATAR_PASSWORD}"'"
   }' | python3 -m json.tool 2>/dev/null
 
 echo ""

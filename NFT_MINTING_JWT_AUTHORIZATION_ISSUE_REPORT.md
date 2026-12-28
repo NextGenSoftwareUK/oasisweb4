@@ -75,7 +75,7 @@ This prevents calling critical provider management endpoints needed for NFT mint
    ```bash
    curl -k -X POST "https://localhost:5004/api/avatar/authenticate" \
      -H "Content-Type: application/json" \
-     -d '{"username":"metabricks_admin","password":"Uppermall1!"}'
+     -d '{"username":"metabricks_admin","password":"<SITE_AVATAR_PASSWORD>"}'
    ```
    
    **Response:**
@@ -292,7 +292,7 @@ Step 4: Verify Provider Status ❌ BLOCKED - Returns "Unauthorized"
 
 **Avatar:**
 - Username: `metabricks_admin`
-- Password: `Uppermall1!`
+- Password: `<SITE_AVATAR_PASSWORD>`
 - Avatar ID: `89d907a8-5859-4171-b6c5-621bfe96930d`
 - Email: max.gershfield1@gmail.com
 

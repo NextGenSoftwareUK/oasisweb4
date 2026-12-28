@@ -19,7 +19,7 @@ builder.Services.AddSwaggerGen();
 var mongoConnectionString = Environment.GetEnvironmentVariable("MONGODB_CONNECTION_STRING")
     ?? builder.Configuration["MongoDB:ConnectionString"]
     ?? builder.Configuration["MongoDBAtlas:ConnectionString"]
-    ?? "mongodb+srv://OASISWEB4:Uppermall1%21@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4";
+    ?? "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4";
 
 Console.WriteLine($"🔗 MongoDB Connection: {mongoConnectionString.Substring(0, Math.Min(50, mongoConnectionString.Length))}...");
 

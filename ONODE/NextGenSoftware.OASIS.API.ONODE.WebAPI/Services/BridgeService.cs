@@ -58,7 +58,7 @@ public class BridgeService
             // For public testnet endpoints, configure via appsettings.json
             var zcashRpcUrl = configuration["ZcashBridge:RpcUrl"] ?? "http://localhost:18232";
             var zcashRpcUser = configuration["ZcashBridge:RpcUser"] ?? "oasis";
-            var zcashRpcPassword = configuration["ZcashBridge:RpcPassword"] ?? "Uppermall1!";
+            var zcashRpcPassword = configuration["ZcashBridge:RpcPassword"] ?? (Environment.GetEnvironmentVariable("SITE_AVATAR_PASSWORD") ?? throw new InvalidOperationException("Set SITE_AVATAR_PASSWORD"));
             var zcashBridge = new ZcashBridgeService(new ZcashRPCClient(zcashRpcUrl, zcashRpcUser, zcashRpcPassword));
 
             // Initialize Aztec bridge - REAL TESTNET CONNECTION, NO MOCKS

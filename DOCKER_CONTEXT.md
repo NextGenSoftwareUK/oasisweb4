@@ -41,7 +41,7 @@ This is the OASIS API - a comprehensive blockchain and NFT management platform t
 **Location**: `NextGenSoftware.OASIS.API.ONODE.WebAPI/OASIS_DNA.json`
 - Contains database connection strings
 - Provider configurations
-- MongoDB connection: `mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4`
+- MongoDB connection: `mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4`
 
 ## Recent Fixes Applied
 
@@ -150,7 +150,7 @@ docker run -p 5000:80 -p 5001:443 oasis-api
 
 # Run with environment variables (for MongoDB connection)
 docker run -p 5000:80 -p 5001:443 \
-  -e "ConnectionStrings__MongoDBOASIS=mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4" \
+  -e "ConnectionStrings__MongoDBOASIS=mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4" \
   oasis-api
 ```
 
@@ -165,7 +165,7 @@ services:
       - "5000:80"
       - "5001:443"
     environment:
-      - ConnectionStrings__MongoDBOASIS=mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4
+      - ConnectionStrings__MongoDBOASIS=mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4
     restart: unless-stopped
 ```
 

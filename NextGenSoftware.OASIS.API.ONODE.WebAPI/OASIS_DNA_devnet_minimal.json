@@ -3,7 +3,7 @@
     "StorageProviders": {
       "MongoDBOASIS": {
         "DBName": "OASISAPI_DEV",
-        "ConnectionString": "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
+        "ConnectionString": "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
       },
       "SolanaOASIS": {
         "WalletMnemonicWords": "adapt afford abandon above age adult ahead accident aim advice agree accuse",

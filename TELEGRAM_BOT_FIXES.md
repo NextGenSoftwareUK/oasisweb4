@@ -32,7 +32,7 @@ if (botService != null)
 ### 3. **Authentication Flow**
 The bot now properly authenticates with the OASIS API using the credentials configured in `NFTService`:
 - Email: `max.gershfield1@gmail.com`
-- Password: `Uppermall1!`
+- Password: `<SITE_AVATAR_PASSWORD>`
 - Bot Avatar ID: `5f7daa80-160e-4213-9e81-94500390f31e`
 
 ## 🚀 How to Run Locally
@@ -121,7 +121,7 @@ curl http://localhost:5000/api/settings/version
 ### Check MongoDB
 ```javascript
 // Connect to MongoDB Atlas
-mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/
+mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/
 
 // Check collections
 db.telegram_avatars.find()
@@ -158,7 +158,7 @@ All configuration is in:
 "TelegramOASIS": {
   "BotToken": "7927576561:AAEFHa3k1t6kj0t6wOu6QtU61KRsNxOoeMo",
   "WebhookUrl": "https://oasisweb4.one/api/telegram/webhook",
-  "MongoConnectionString": "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4",
+  "MongoConnectionString": "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4",
   "TreasuryWalletAddress": "Be51B1n3m1MCtZYvH8JEX3LnZZwoREyH4rYoyhMrkxJs",
   "RewardTokenMintAddress": "",
   "RewardTokenSymbol": "EXP",

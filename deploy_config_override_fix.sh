@@ -62,7 +62,7 @@ TASK_DEFINITION_ARN=$(aws ecs register-task-definition \
     "environment": [
       {
         "name": "ConnectionStrings__MongoDBOASIS",
-        "value": "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
+        "value": "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4"
       },
       {
         "name": "ASPNETCORE_ENVIRONMENT",

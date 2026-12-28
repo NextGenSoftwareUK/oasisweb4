@@ -18,7 +18,7 @@ NC='\033[0m'
 
 # Credentials from meta-bricks
 USERNAME="metabricks_admin"
-PASSWORD="Uppermall1!"
+PASSWORD="${SITE_AVATAR_PASSWORD:?Set SITE_AVATAR_PASSWORD}"
 
 echo -e "${YELLOW}Step 1: Authenticating with metabricks_admin...${NC}"
 

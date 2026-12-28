@@ -248,7 +248,7 @@ TOGETHER WE CAN CREATE A BETTER WORLD...</b></b>
                 string botToken = "8000192131:AAE3DY-AxbnhaPBaLF_mBogV169CeRXGleg";
                 string webhookUrl = ""; // Empty for local polling
                 // Note: In C# code, use the actual ! character, not URL-encoded %21
-                string mongoConnectionString = "mongodb+srv://OASISWEB4:Uppermall1!@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4";
+                string mongoConnectionString = "mongodb+srv://<user>:<password>@oasisweb4.ifxnugb.mongodb.net/?retryWrites=true&w=majority&appName=OASISWeb4";
                 
                 var provider = new TelegramOASIS(botToken, webhookUrl, mongoConnectionString);
                 
@@ -272,7 +272,7 @@ TOGETHER WE CAN CREATE A BETTER WORLD...</b></b>
                 return new NFTService(
                     "http://localhost:5000",  // Fixed: Changed from 5003 to 5000 (actual OASIS API port)
                     "max.gershfield1@gmail.com",
-                    "Uppermall1!",
+                    (Environment.GetEnvironmentVariable("SITE_AVATAR_PASSWORD") ?? throw new InvalidOperationException("Set SITE_AVATAR_PASSWORD")),
                     Guid.Parse("5f7daa80-160e-4213-9e81-94500390f31e"),
                     logger
                 );
